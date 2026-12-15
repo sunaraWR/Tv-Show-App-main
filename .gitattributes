@@ -1,0 +1,16 @@
+* text=auto
+
+# Android application
+*.java linguist-detectable=true
+*.xml linguist-detectable=true
+
+# Backend API
+*.js linguist-detectable=true
+
+# Build configuration
+*.gradle linguist-detectable=true
+
+# Exclude generated files and dependencies
+**/node_modules/** linguist-vendored=true
+**/build/** linguist-generated=true
+**/gradle/wrapper/** linguist-generated=true
